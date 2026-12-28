@@ -36,5 +36,5 @@ Connect & Contact
 
 • X (Twitter): @KLjinda
 • LinkedIn: linkedin.com/in/klm2178
-• Substack: [Add Your Substack Link Here]
+• Substack: 
 • Email: klmeena2000@gmail.com
